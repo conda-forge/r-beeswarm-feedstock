@@ -4,7 +4,7 @@
 
 package:
   name: r-beeswarm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: beeswarm_{{ version }}.tar.gz
@@ -14,7 +14,7 @@ source:
   sha256: 51f4339bf4080a2be84bb49a844c636625657fbed994abeaa42aead916c3d504
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
